@@ -1,0 +1,92 @@
+/*sm*/
+@media (min-width:640px) {
+.topp .inner .para-1
+{
+    font-size: 12px;
+}
+
+.topp .inner .para-2
+{
+    font-size: 24px;
+}
+
+.botomm .special
+{
+    font-size: 30px;
+}
+
+.botomm .top h2{
+    font-size: 16px;
+}
+
+
+.botomm .top p{
+    font-size: 11px;
+}
+
+
+.botomm .inner-bottom h4{
+    font-size: 14px;
+}
+
+.botomm .inner-bottom .testt{
+    font-size: 12px;
+}
+
+nav .testtt .th-left  h1{
+    font-size: 24px;
+}
+
+nav .testtt .th-left p{
+  display: block;
+}
+
+nav .testtt .th-right .btttn
+{
+    display: block;
+}
+
+
+.testtt
+{
+width: 90%;
+margin: auto;
+}
+
+.topp ,.botomm
+{
+width: 90%;
+margin: auto;
+}
+
+
+nav .th-right img
+{
+    width: 15%;
+    height: 15%;
+}
+
+
+
+}
+
+/*md*/
+@media (min-width:768px){
+nav .th-right img
+{
+    width: 11%;
+    height: 11%;
+}
+}
+
+/*lg*/
+@media (min-width:1024px) {
+nav .th-right img
+{
+    width: 7%;
+    height: 7%;
+}
+
+}
+
+

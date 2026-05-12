@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactHub</title>
+    <link rel="stylesheet" href="css/all.min.css">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="pb-5">
+            <nav class="fixed-top navbar">
+                <div class=" testtt d-flex align-items-center">
+                    <div class="w-50 th-left d-flex align-items-center column-gap-3">
+                        <div class="nav-edit">
+                            <i class="fa-solid fa-address-book" style="color: hsl(0, 0%, 100%);"></i>
+                        </div>
+                        <div class="d-flex flex-column">
+                            <h1 class="fw-bold m-0">Contact<span class="th-purple">Hub</span></h1>
+                            <p class="m-0">Smart Contact Manager</p>
+                        </div>
+                    </div>
+                    <div class="w-50 th-right d-flex column-gap-2 align-items-center justify-content-end">
+                        <button class="purple-btn btn text-white"><i class="fa-solid fa-plus"
+                                style="color: #ffffff;"></i> Add <span class="d-none d-md-inline-block">Content</span>
+                        </button>
+                        <button class="btn btttn">
+                            <span><i class="fa-solid fa-bell"></i></span>
+                        </button>
+                        <button class="btn btttn">
+                            <span><i class="fa-solid fa-gear"></i></span>
+                        </button>
+                        <img src="img/imgi_1_avatar-4.jpg" alt="person">
+                    </div>
+                </div>
+            </nav>
+        </section>
+        <section class="topp mt-5 pt-4">
+            <div class="row g-3" id="topDate">
+            </div>
+        </section>
+
+        <section class="botomm mt-5">
+            <div class="row">
+                
+              <div class="col-lg-9">
+                    <section>
+                        <h2 class="fw-bold special">All Contacts</h2>
+                        <p class="para-spe mt-2">Manage and organize your 0 contacts</p>
+                        <div class="father">
+                            <input type="text" class="form-control rounded-3" placeholder="Search by name,phone or email..." id="searchTest">
+                            <span class="my-serch"><i class="fa-solid fa-magnifying-glass"></i></span>
+                        </div>
+                    </section>
+                    <div class="row my-4 g-3" id="demoCartona">  
+
+                   </div>
+                </div>
+
+                <div class=" col-lg-3">
+                    <div class="inner d-flex flex-column row-gap-2">
+                        <div class="num-1">                           
+                            <div class="top">
+                                <div class="inner-top d-flex">
+                                    <div class="yellow d-flex align-items-center justify-content-center me-2">
+                                        <span>
+                                            <i class="fa-solid fa-star" style="color: #ffffff;"></i>
+                                        </span>
+                                    </div>
+                                    <div class="d-flex flex-column">
+                                        <h2 class="div fw-bold m-0">Favorites</h2>
+                                        <p class="m-0">Quick access to starred contacts</p>
+                                    </div>
+                                </div>
+                            </div>   
+                            <div class="bottom" id="favRight">
+                         <div class="ffirst d-flex justify-content-center align-items-center did">
+                 <p>No favorites yet</p>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="num-2">
+                            <div class="top">
+                                <div class="inner-top d-flex">
+                                    <div class="bink d-flex align-items-center justify-content-center me-2">
+                                        <span>
+                                            <i class="fa-solid fa-heart-pulse" style="color: #ffffff;"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        <h2 class="div fw-bold m-0">Emergency</h2>
+                                        <p class="m-0">Important contacts for urgent calls</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bottom" id="emgRight">
+                   <div class="ffirst1 d-flex justify-content-center align-items-center did">
+                                <p>No emergency contacts</p>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tak-opa modal d-none" id="myModel">
+            <div class="box">
+                <div class="new-top d-flex justify-content-between">
+                    <h2>Add New Contact</h2>
+                    <button class="btn">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <form class="mb-4 new-bottom mt-4 d-flex flex-column row-gap-3">
+                    <div class="text-center">
+                        <div class="my-photo mb-2">
+                            <i class="fa-solid fa-user fs-3" style="color: rgb(255, 255, 255);"></i>
+                        </div>
+                        <label for="photoInput" class="my-spec">
+                            <span><i class="fa-solid fa-camera"></i></span>
+                            <span>Change Photo</span>
+                            <input type="file" id="photoInput" accept="image/*" >
+                        </label>
+                    </div>
+                    <div class="d-flex flex-column row-gap-1">
+                        <label for="name">Full Name <span class="my-red">*</span></label>
+                        <input id="name" name="FullName" type="text" class="form-control" placeholder="Enter full name" required>
+                        <p class="d-none text-danger mt-2 spa">Name should contain only letters and spaces (2-50 characters)</p>
+                    </div>
+                    <div class="d-flex flex-column row-gap-1">
+                        <label for="PhoneNumber">Phone Number <span class="my-red">*</span></label>
+                        <input id="PhoneNumber" name="PhoneNumber" type="number" class="form-control"
+                            placeholder="e.g.,01012345678" required>
+                            <p class="d-none text-danger mt-2 spa">Please enter a valid Egyptian phone number</p>
+                    </div>
+                    <div class="d-flex flex-column row-gap-1">
+                        <label for="email">Email Address</label>
+                        <input id="email" name="email" type="email" class="form-control" placeholder="name@example.com">
+                        <p class="d-none text-danger mt-2 spa">Please enter a valid email address (example: name@email.com)</p>
+                    </div>
+                    <div class="d-flex flex-column row-gap-1">
+                        <label for="address">Address</label>
+                        <input id="address" name="address" type="text" class="form-control" placeholder="Enter address">
+                    </div>
+                    <div class="d-flex flex-column row-gap-1">
+                        <label for="group">Group</label>
+                        <select name="group" id="group" class="form-control my-selec">
+                            <option value="Select a group" selected>Select a group</option>
+                            <option value="Family">Family</option>
+                            <option value="Friends">Friends</option>
+                            <option value="Work">Work</option>
+                            <option value="School">School</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="d-flex flex-column row-gap-1">
+                        <label for="notes">Notes</label>
+                        <textarea class="my-text form-control" name="address" id="notes"
+                            placeholder="Add notes about this contact"></textarea>
+                    </div>
+                    <div class="d-flex column-gap-3">
+                        <div class="share d-flex justify-content-center align-items-center column-gap-2">
+                            <input type="checkbox" name="Favorite" id="Favorite" class="checkk">
+                            <label for="Favorite">
+                                <span>
+                                    <i class="fa-solid fa-star" style="color: #ffb900;"></i>
+                                    Favorite
+                                </span>
+                            </label>
+                        </div>
+                        <div class="share d-flex justify-content-center align-items-center column-gap-2">
+                            <input type="checkbox" name="Emergency" id="Emergency" class="checkk">
+                            <label for="Emergency">
+                                <span>
+                                    <i class="fa-solid fa-heart-pulse" style="color: #ff2056;"></i>
+                                    Emergency
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="d-flex column-gap-3 lastt mt-3">
+                        <button class="btnCancel btn fw-bold" id="btnCancel" type="button">Cancel</button>
+                        <button class="btnSave btn fw-bold" id="btnSave" type="button"><i class="fa-solid fa-check me-1"
+                                style="color: #ffffff;"></i>Save Contact</button>
+                        <button class="btnSave btn fw-bold d-none" id="btnupdate" type="button"><i class="fa-solid fa-check me-1"
+                                style="color: #ffffff;"></i>Save Contact</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/style.js"></script>
+</body>
+
+</html>
